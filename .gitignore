@@ -1,0 +1,9 @@
+# .NET build and test outputs
+**/bin/
+**/obj/
+**/TestResults/
+
+# Local secrets
+.env*
+!.env.example
+secrets.json

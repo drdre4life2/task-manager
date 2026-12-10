@@ -1,0 +1,5 @@
+@TaskManagementApiHost = http://localhost:5015
+
+GET {{TaskManagementApiHost}}/health
+
+###
