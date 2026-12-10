@@ -1,0 +1,156 @@
+.listPage {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.header,
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: minmax(13rem, 2fr) repeat(4, minmax(7rem, 1fr));
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.8rem;
+  background: var(--surface);
+}
+
+.filters label {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.filters input,
+.filters select {
+  width: 100%;
+  min-height: 2.65rem;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  color: var(--foreground);
+  font: inherit;
+  font-weight: 400;
+}
+
+.results {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.task {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.8rem;
+  background: var(--surface);
+}
+
+.task h2,
+.dialog h2 {
+  margin: 0 0 0.45rem;
+  overflow-wrap: anywhere;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.task h2 a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.attributes,
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.attributes {
+  gap: 0.5rem 1rem;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.attributes div {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+}
+
+.attributes dt {
+  font-weight: 650;
+}
+
+.pagination {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.danger {
+  color: var(--danger);
+}
+
+.dialog {
+  width: min(28rem, calc(100vw - 2rem));
+  margin: auto;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 0.8rem;
+  background: var(--surface);
+  color: var(--foreground);
+}
+
+.dialog::backdrop {
+  background: rgb(10 29 32 / 55%);
+}
+
+.dialog p {
+  margin-bottom: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.deleteConfirm {
+  background: var(--danger);
+  border-color: var(--danger);
+}
+
+.notice {
+  color: var(--accent);
+}
+
+@media (max-width: 52rem) {
+  .filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .search {
+    grid-column: 1 / -1;
+  }
+
+  .task {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 25rem) {
+  .filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

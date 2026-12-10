@@ -1,0 +1,82 @@
+.screen {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 52rem;
+}
+
+.screen h1 {
+  font-size: clamp(1.65rem, 4vw, 2.25rem);
+  line-height: 1.2;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.screen h2 {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.back {
+  width: fit-content;
+  color: var(--accent, #12665c);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.panel, .notice {
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1rem, 4vw, 1.5rem);
+  border: 1px solid var(--border, #cdd9db);
+  border-radius: .85rem;
+  background: var(--surface, #fff);
+}
+
+.notice {
+  border-color: #c98629;
+  background: #fff8e9;
+  color: #4a3416;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 1rem;
+}
+
+.field {
+  display: grid;
+  align-content: start;
+  min-width: 0;
+  gap: .35rem;
+}
+
+.field label, .metrics dt {
+  font-weight: 650;
+}
+
+.field input, .field select, .field textarea {
+  width: 100%;
+  min-width: 0;
+  padding: .65rem .75rem;
+  border: 1px solid var(--border, #cdd9db);
+  border-radius: .45rem;
+  background: var(--surface, #fff);
+  color: inherit;
+  font: inherit;
+}
+
+.field textarea { resize: vertical; }
+.field [aria-invalid="true"] { border-color: var(--danger, #a52828); }
+.field :focus-visible, .screen a:focus-visible, .screen button:focus-visible {
+  outline: 2px solid var(--accent, #12665c);
+  outline-offset: 3px;
+}
+
+.error { color: var(--danger, #a52828); }
+.muted { color: var(--muted, #486066); }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+.metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: 1rem; }
+.metrics dd { margin-top: .2rem; }
+.danger { color: var(--danger, #a52828); }
